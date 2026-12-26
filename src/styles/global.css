@@ -17,12 +17,12 @@
 /* Follow system preference when no explicit choice is set. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --fg: #e8e6df;
-    --fg-muted: #999592;
-    --bg: #14130f;
-    --accent: #8fb89a;
-    --rule: #2b2a25;
-    --code-bg: #1f1e1a;
+    --fg: #f1f5fb;
+    --fg-muted: #c1ceda;
+    --bg: #101923;
+    --accent: #81d5ff;
+    --rule: #374452;
+    --code-bg: #182534;
   }
 }
 
@@ -37,12 +37,12 @@
   --code-bg: #f0eee6;
 }
 :root[data-theme="dark"] {
-  --fg: #e8e6df;
-  --fg-muted: #999592;
-  --bg: #14130f;
-  --accent: #8fb89a;
-  --rule: #2b2a25;
-  --code-bg: #1f1e1a;
+  --fg: #f1f5fb;
+  --fg-muted: #c1ceda;
+  --bg: #101923;
+  --accent: #81d5ff;
+  --rule: #374452;
+  --code-bg: #182534;
 }
 
 * { box-sizing: border-box; }
@@ -56,6 +56,7 @@ body {
 }
 
 main {
+  overflow-wrap: anywhere;
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 2.5rem 1.25rem 4rem;
@@ -67,22 +68,34 @@ header.site {
   padding: 1.5rem 1.25rem 0.5rem;
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
 }
 header.site a.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
   font-weight: 600;
   font-size: 1.05rem;
   color: var(--fg);
   text-decoration: none;
 }
+header.site nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(.45rem, 2.5vw, 1rem);
+  font-size: clamp(.8rem, 3.6vw, .95rem);
+  flex-wrap: wrap;
+}
 header.site nav a {
   color: var(--fg-muted);
   text-decoration: none;
-  margin-left: 1rem;
 }
-header.site nav a:hover { color: var(--accent); }
+header.site nav a.consulting { color: var(--accent); font-weight: 600; }
+header.site nav a:hover { color: var(--accent); text-decoration: underline; }
+.work-link { border-left: 3px solid var(--accent); padding-left: 1rem; }
+.work-link a { white-space: nowrap; font-weight: 600; }
 
 /* ---- theme toggle ---- */
 
@@ -91,7 +104,6 @@ header.site nav a:hover { color: var(--accent); }
   border: 1px solid var(--rule);
   border-radius: 6px;
   padding: 0.3rem 0.4rem;
-  margin-left: 1rem;
   cursor: pointer;
   color: var(--fg-muted);
   display: inline-flex;
