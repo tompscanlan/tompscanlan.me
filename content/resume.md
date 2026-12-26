@@ -62,7 +62,7 @@ Pre-sales role weighted ~75% toward engineering spikes that shipped as product f
 ### Senior Consultant, VMware Inc. (via MomentumSI acquisition) | 2014–2018
 
 - Introduced containers, Kubernetes, and modern DevOps practices to VMware PSO; trained hundreds of consultants
-- Delivered infrastructure reliability and automation engagements (configuration management, CI/CD, cloud migration) at Capital One, Comcast, FedEx, and similar large enterprises
+- Delivered infrastructure reliability and automation engagements (configuration management, CI/CD, cloud migration) at large enterprises in banking, telecom and logistics
 
 ## Early Career (1997–2014)
 
