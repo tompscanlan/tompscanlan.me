@@ -143,5 +143,5 @@ for testing. Snowglobe's focus is real https names, so OAuth works the way it do
 network, and one file you keep with your project.
 
 If you're testing something on atproto, I'd like to help you get it running in a snowglobe. Reply to
-me on Bluesky at [@tompscanlan.bsky.social](https://bsky.app/profile/tompscanlan.bsky.social), or
+me on Bluesky at [@tompscanlan.me](https://bsky.app/profile/did:plc:cfo32kiwdectu33qzoyvrxex), or
 [open an issue](https://github.com/OpenMeet-Team/snowglobe/issues).

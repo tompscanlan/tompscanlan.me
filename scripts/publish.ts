@@ -3,7 +3,7 @@
  * Publish records to Tom's PDS using standard.site lexicons.
  *
  * Auth via env vars (NEVER commit these):
- *   ATPROTO_HANDLE        e.g. tompscanlan.bsky.social
+ *   ATPROTO_HANDLE        e.g. tompscanlan.me
  *   ATPROTO_APP_PASSWORD  app password from bsky.app/settings/app-passwords
  *
  * Subcommands:
