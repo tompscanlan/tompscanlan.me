@@ -17,7 +17,7 @@ const DOCUMENT_NSID = "site.standard.document";
 const SITE = {
   url: "https://tompscanlan.me",
   name: "Tom Scanlan",
-  description: "Principal engineer — 25+ years building production systems. Founder of OpenMeet.",
+  description: "Principal software architect — 25+ years building production systems. Founder of OpenMeet.",
 };
 
 const CONTENT_DIR = join(process.cwd(), "content");

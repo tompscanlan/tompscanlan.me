@@ -66,7 +66,7 @@ const SITE_CONFIG = {
   url: "https://tompscanlan.me",
   name: "Tom Scanlan",
   description:
-    "Principal engineer — 25+ years building production systems. Founder of OpenMeet.",
+    "Principal software architect — 25+ years building production systems. Founder of OpenMeet.",
 };
 
 function extractPlainText(md: string): string {
