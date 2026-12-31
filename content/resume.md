@@ -34,7 +34,7 @@ I help software teams deliver what their customers are waiting for. I solve the 
 
 Open-source, federated alternative to Meetup for grassroots organizers. Sole architect and operator of the production system.
 
-- Designed and built the whole product: six backend services and a web app (TypeScript), on self-hosted Kubernetes
+- Designed and built the whole product, backend services and a web app, on self-hosted Kubernetes
 - Gave people accounts and data they own and can move to another provider (AT Protocol), with real-time group chat (Matrix)
 - Shipped AI features with a capped cost per request: a cheap model goes first, and a stronger one is used only when confidence is low
 - Caught a backup method that reported success while dropping writes under test, and replaced it with integrity-checked backups
@@ -76,6 +76,6 @@ Pre-sales role, about three quarters engineering: prototypes built for customers
 
 **Problems I take on:** a customer-facing fix that has slipped release after release; a change that crosses teams or codebases no single team owns; releases that are manual, slow or risky; a team that has to learn Kubernetes or automated delivery while still shipping.
 
-About 15 hours a week, remote from Louisville, Kentucky. Written first: email, tickets and pull requests, with calls when they help. Recent work is mostly TypeScript, Go, Kubernetes and PostgreSQL; I pick up whatever the problem needs. Contracts and invoices are through OpenMeet LLC.
+About 15 hours a week, remote from Louisville, Kentucky. Written first: email, tickets and pull requests, with calls when they help. Contracts and invoices are through OpenMeet LLC.
 
 **To start:** email me a paragraph about what is stuck, at [tom@openmeet.net](mailto:tom@openmeet.net).
