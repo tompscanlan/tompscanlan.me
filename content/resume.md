@@ -12,7 +12,7 @@ tags: [resume]
 
 Available about 15 hours a week · remote from Louisville, Kentucky
 
-[tompscanlan@gmail.com](mailto:tompscanlan@gmail.com) · [scanlanservices.com](https://scanlanservices.com) · [github.com/tompscanlan](https://github.com/tompscanlan) · [linkedin.com/in/tomscanlan](https://www.linkedin.com/in/tomscanlan)
+[tom@openmeet.net](mailto:tom@openmeet.net) · [scanlanservices.com](https://scanlanservices.com) · [github.com/tompscanlan](https://github.com/tompscanlan) · [linkedin.com/in/tomscanlan](https://www.linkedin.com/in/tomscanlan)
 
 ## What I do
 
@@ -78,4 +78,4 @@ Pre-sales role, about three quarters engineering: prototypes built for customers
 
 About 15 hours a week, remote from Louisville, Kentucky. Written first: email, tickets and pull requests, with calls when they help. Recent work is mostly TypeScript, Go, Kubernetes and PostgreSQL; I pick up whatever the problem needs. Contracts and invoices are through OpenMeet LLC.
 
-**To start:** email me a paragraph about what is stuck, at [tompscanlan@gmail.com](mailto:tompscanlan@gmail.com).
+**To start:** email me a paragraph about what is stuck, at [tom@openmeet.net](mailto:tom@openmeet.net).
